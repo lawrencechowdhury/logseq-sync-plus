@@ -62,3 +62,4 @@ Set your own encryption passphrase at the very start and write it down somewhere
 Logseq is a trademark of its respective owner. Logseq Sync Plus is an independent Windows sync utility and is not affiliated with or endorsed by the Logseq project. Behaviour of sync and conflict handling may differ between releases.
 
 <!-- m:47ca2125dd -->
+
